@@ -6,5 +6,9 @@
         {
             Console.WriteLine("Hello, World!");
         }
+        int plus(int a, int b)
+        {
+            return a + b;
+        }
     }
 }

@@ -6,5 +6,9 @@
         {
             Console.WriteLine("Hello, World!");
         }
+        int umn(int a, int b)
+        {
+            return a * b;
+        }
     }
 }
